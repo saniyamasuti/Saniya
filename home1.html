@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Elegant Jewelry</title>
+    <link rel="stylesheet" href="homw1.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Elegant Jewelry</h1>
+</header>
+<nav>
+    <a href="home1.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="cateory.html">Categories</a>
+    <a href="contact1.html">Contact</a>
+    <a href="cart.html">🛒</a>
+</nav>
+
+<section class="hero">
+    <h1>Beautiful Jewelry for Every Occasion</h1>
+    <p>Discover our latest collections</p>
+    <a href="shop.html" class="btn">Shop Now</a>
+</section>
+
+<section class="section">
+    <h2>Shop by Category</h2>
+    <div class="categories">
+
+        <div class="products">
+           <a href="ring.html"><img src="https://i.pinimg.com/736x/e7/a3/14/e7a314f2ee9c3d52def0744a709ce165.jpg" alt=""></a> 
+            <h3>Rings</h3>
+            <p class="price">$299.00</p>
+            <button onclick="addToCart('Rings' ,299,'https://i.pinimg.com/736x/e7/a3/14/e7a314f2ee9c3d52def0744a709ce165.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <a href="ear.html"><img src="https://i.pinimg.com/736x/10/bb/ad/10bbad5751b0d7378a324b93763a976d.jpg" alt=""></a>
+            <h3>Earrings</h3>
+            <p class="price">$150.00</p>
+            <button onclick="addToCart('Earrings' ,150,'https://i.pinimg.com/736x/10/bb/ad/10bbad5751b0d7378a324b93763a976d.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <img src="https://i.pinimg.com/1200x/7c/2c/c2/7c2cc2d46f49b1b536c69b7b42c69539.jpg" alt="">
+            <h3>Necklaces</h3>
+            <p class="price">$500.00</p>
+            <button onclick="addToCart('Necklaces' ,500,'https://i.pinimg.com/1200x/7c/2c/c2/7c2cc2d46f49b1b536c69b7b42c69539.jpg')">Add to cart</button>
+        </div>
+        <div class="products">
+            <img src="https://i.pinimg.com/1200x/ad/b5/cb/adb5cbd2cf1ff1ffcc572270b047220f.jpg" alt="">
+            <h3>Bracelets</h3>
+            <p class="price">$250.00</p>
+            <button onclick="addToCart('products' ,250,'https://i.pinimg.com/1200x/ad/b5/cb/adb5cbd2cf1ff1ffcc572270b047220f.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <img src="https://i.pinimg.com/1200x/ac/d0/3a/acd03aa5d5e39e1c8eabbbbf94ea6aef.jpg" alt="">
+            <h3>Diamond Ring</h3>
+            <p class="price">$199</p>
+            <button onclick="addToCart(' Diamond Ring' ,199,'https://i.pinimg.com/1200x/ac/d0/3a/acd03aa5d5e39e1c8eabbbbf94ea6aef.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <img src="https://i.pinimg.com/736x/85/22/48/8522486281daacd8a8dd9f1423ff9207.jpg" alt="">
+            <h3>Gold Necklace</h3>
+            <p class="price">$299</p>
+            <button onclick="addToCart('Gold Necklace' ,299,'https://i.pinimg.com/736x/85/22/48/8522486281daacd8a8dd9f1423ff9207.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <img src="https://i.pinimg.com/736x/f6/aa/e3/f6aae389589e5bae6524a2b03d91ec16.jpg" alt="">
+            <h3>Silver Earrings</h3>
+            <p class="price">$99</p>
+            <button onclick="addToCart('Silver Earrings' ,99,'https://i.pinimg.com/736x/f6/aa/e3/f6aae389589e5bae6524a2b03d91ec16.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <img src="https://i.pinimg.com/1200x/a6/8a/13/a68a13da5f2a6a0379a84df4db6bea87.jpg" alt="">
+            <h3>Gold bangles</h3>
+            <p class="price">$400</p>
+            <button onclick="addToCart('Gold bangles' ,400,'https://i.pinimg.com/1200x/a6/8a/13/a68a13da5f2a6a0379a84df4db6bea87.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <img src="https://i.pinimg.com/736x/8e/65/12/8e6512141d79fa515462fe8ecb891765.jpg" alt="">
+            <h3>Silver anklets</h3>
+            <p class="price">$199</p>
+            <button onclick="addToCart('Silver anklets' ,199,'https://i.pinimg.com/736x/8e/65/12/8e6512141d79fa515462fe8ecb891765.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <img src="https://i.pinimg.com/1200x/fd/02/f7/fd02f74196b3d1fe3e8779bc095587b7.jpg" alt="">
+            <h3>waist Chain</h3>
+            <p class="price">$150</p>
+            <button onclick="addToCart('waist Chain' ,150,'https://i.pinimg.com/1200x/fd/02/f7/fd02f74196b3d1fe3e8779bc095587b7.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <img src="https://i.pinimg.com/1200x/6e/c6/f4/6ec6f4c6055f2e307ff8f2a112087ae9.jpg" alt="">
+            <h3>Bridal set</h3>
+            <p class="price">$300</p>
+            <button onclick="addToCart('Bridal set' ,300,'https://i.pinimg.com/1200x/6e/c6/f4/6ec6f4c6055f2e307ff8f2a112087ae9.jpg')">Add to cart</button>
+        </div>
+
+        <div class="products">
+            <img src="https://i.pinimg.com/736x/c3/55/43/c35543b4d11d78c3812e6630476c7d50.jpg" alt="">
+            <h3>Men watch</h3>
+            <p class="price">$150</p>
+            <button onclick="addToCart('Men watch' ,150,'https://i.pinimg.com/736x/c3/55/43/c35543b4d11d78c3812e6630476c7d50.jpg')">Add to cart</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Elegant Jewelry | All Rights Reserved</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

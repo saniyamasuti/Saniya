@@ -1,0 +1,40 @@
+{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    display: flex;
+    background-color: aquamarine;
+    justify-content: space-between;
+    height: 50px;
+    padding: 10px;
+}
+nav,input{
+    height: 25px;
+
+}
+.nav-links::placeholder{
+    display: flex;
+    gap: 40px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+.nav-links::placeholder{
+    height: 50px;
+}
+nav,input{
+    display: flex;
+    height: 60px;
+    width: 80px;
+    flex-direction: row;
+}
+.product{
+    padding: 30px;
+    height: fit-content;
+    border: 1px solid black;
+    margin: 20px;
+}
+.product{
+    background-color: white;
+}

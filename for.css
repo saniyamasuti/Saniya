@@ -1,0 +1,97 @@
+/* Background Styling */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #c5b5b5, #9f6868);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.forgot-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Box */
+.forgot-box {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.forgot-box h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.info-text {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Input */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #9f6868;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 117, 140, 0.3);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color:  #4e73df;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2e59d9;
+}
+
+/* Back to Login */
+.back-login {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.back-login a {
+    text-decoration: none;
+    color: #ff758c;
+}
+
+.back-login a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,63 @@
+/* Reset default margin */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    background-image: url("https://i.pinimg.com/736x/73/54/a5/7354a5d415f6c1f62ec4ea7ab6cb1598.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    font-family: cursive;
+}
+
+/* Header */
+header {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    padding-top: 150px;
+    color: white;
+    font-size: 70px;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    border: none;
+    background-color:  #917171;
+    height: 45px;
+    width: 250px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover {
+    background-color: gold;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(192, 149, 149);
+    color: white;
+    height: 100px;
+    text-align: center;
+    padding-top: 25px;
